@@ -94,12 +94,7 @@ const pedro = {
 ## ⟢ Atividade
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PedroAugustojardim&show_icons=true&hide_border=true&bg_color=0B0F17&title_color=22D3A6&icon_color=F59E0B&text_color=E5E7EB&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub"/>
   <img height="165" src="https://streak-stats.demolab.com?user=PedroAugustojardim&hide_border=true&background=0B0F17&ring=22D3A6&fire=F59E0B&currStreakLabel=22D3A6&sideLabels=E5E7EB&currStreakNum=E5E7EB&sideNums=E5E7EB&dates=6B7280&stroke=1F2937" alt="Sequência de contribuições"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PedroAugustojardim&bg_color=0B0F17&color=9CA3AF&line=22D3A6&point=F59E0B&area=true&area_color=22D3A6&hide_border=true" alt="Gráfico de contribuições" width="100%"/>
 </p>
 
 ## ⟢ Contato

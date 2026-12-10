@@ -97,6 +97,12 @@ const pedro = {
   <img height="165" src="https://streak-stats.demolab.com?user=PedroAugustojardim&hide_border=true&background=0B0F17&ring=22D3A6&fire=F59E0B&currStreakLabel=22D3A6&sideLabels=E5E7EB&currStreakNum=E5E7EB&sideNums=E5E7EB&dates=6B7280&stroke=1F2937" alt="Sequência de contribuições"/>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PedroAugustojardim/PedroAugustojardim/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PedroAugustojardim/PedroAugustojardim/output/snake-light.svg"/>
+  <img alt="Cobrinha percorrendo o gráfico de contribuições" src="https://raw.githubusercontent.com/PedroAugustojardim/PedroAugustojardim/output/snake-dark.svg" width="100%"/>
+</picture>
+
 ## ⟢ Contato
 
 <p>

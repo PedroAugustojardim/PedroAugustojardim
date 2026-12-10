@@ -106,6 +106,8 @@ const pedro = {
 ## ⟢ Contato
 
 <p>
+  <a href="mailto:pedroaugustojardim@gmail.com"><img src="https://img.shields.io/badge/pedroaugustojardim@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail: pedroaugustojardim@gmail.com"/></a>
+  <a href="https://wa.me/5521994987057"><img src="https://img.shields.io/badge/+55%2021%2099498--7057-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp: +55 21 99498-7057"/></a>
   <a href="https://github.com/PedroAugustojardim"><img src="https://img.shields.io/badge/GitHub-0B0F17?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <!-- Troque SEU-USUARIO pelo seu LinkedIn e descomente:
   <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>

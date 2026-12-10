@@ -98,9 +98,9 @@ const pedro = {
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PedroAugustojardim/PedroAugustojardim/output/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PedroAugustojardim/PedroAugustojardim/output/snake-light.svg"/>
-  <img alt="Cobrinha percorrendo o gráfico de contribuições" src="https://raw.githubusercontent.com/PedroAugustojardim/PedroAugustojardim/output/snake-dark.svg" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PedroAugustojardim/PedroAugustojardim/output/mine-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PedroAugustojardim/PedroAugustojardim/output/mine-light.svg"/>
+  <img alt="Cinco mineradores quebrando as gemas do gráfico de contribuições" src="https://raw.githubusercontent.com/PedroAugustojardim/PedroAugustojardim/output/mine-dark.svg" width="100%"/>
 </picture>
 
 ## ⟢ Contato

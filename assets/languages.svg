@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
+  <defs>
+    <style>
+      .h{font-size:14px;fill:#9CA3AF;letter-spacing:2px}
+      .n{font-size:15px;fill:#E5E7EB}
+      .p{font-size:15px;fill:#6B7280}
+      .seg{animation:grow 1.4s cubic-bezier(.2,.8,.2,1) both;transform-box:fill-box;transform-origin:left}
+      @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    </style>
+    <clipPath id="bar"><rect x="48" y="66" width="1104" height="18" rx="9"/></clipPath>
+  </defs>
+  <rect width="1200" height="210" rx="18" fill="#0B0F17"/>
+  <text x="48" y="44" class="h">LANGUAGE SPECTRUM · repositórios próprios</text>
+
+  <g clip-path="url(#bar)">
+    <rect x="48"   y="66" width="398" height="18" fill="#F7DF1E" class="seg"/>
+    <rect x="446"  y="66" width="309" height="18" fill="#3178C6" class="seg" style="animation-delay:.1s"/>
+    <rect x="755"  y="66" width="166" height="18" fill="#A78BFA" class="seg" style="animation-delay:.2s"/>
+    <rect x="921"  y="66" width="116" height="18" fill="#E34F26" class="seg" style="animation-delay:.3s"/>
+    <rect x="1037" y="66" width="107" height="18" fill="#22D3A6" class="seg" style="animation-delay:.4s"/>
+    <rect x="1144" y="66" width="8"   height="18" fill="#FFD43B" class="seg" style="animation-delay:.5s"/>
+  </g>
+
+  <g transform="translate(48 130)">
+    <circle cx="6" cy="-5" r="6" fill="#F7DF1E"/><text x="20" class="n">JavaScript</text><text x="120" class="p">36%</text>
+    <circle cx="206" cy="-5" r="6" fill="#3178C6"/><text x="220" class="n">TypeScript</text><text x="320" class="p">28%</text>
+    <circle cx="406" cy="-5" r="6" fill="#A78BFA"/><text x="420" class="n">CSS</text><text x="465" class="p">15%</text>
+    <circle cx="566" cy="-5" r="6" fill="#E34F26"/><text x="580" class="n">HTML</text><text x="635" class="p">10%</text>
+    <circle cx="736" cy="-5" r="6" fill="#22D3A6"/><text x="750" class="n">Shell</text><text x="808" class="p">10%</text>
+    <circle cx="906" cy="-5" r="6" fill="#FFD43B"/><text x="920" class="n">Python</text><text x="988" class="p">&lt;1%</text>
+  </g>
+  <text x="48" y="178" class="p" style="font-size:12px">+ Kotlin nos primeiros estudos · fonte: GitHub Linguist, dez/2026</text>
+</svg>
